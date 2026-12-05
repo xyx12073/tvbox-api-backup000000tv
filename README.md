@@ -473,3 +473,4 @@ ls ry/ tvbox/ tvbox/live/ list.txt SUMMARY.txt livelist.txt cjlist.txt pylist.tx
 | Telegram 链接 | 已更新为 https://t.me/tg6603 |
 | 项目定位 | 更新为「TVBox 接口与直播源自动备份项目」，明确备份、聚合、自动化、防冲突四大核心 |
 | 文档版本 | 升级至 v2（9月30日最新模板），重写项目说明与 README，消除旧版混乱格式 |
+
